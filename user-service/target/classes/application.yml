@@ -1,0 +1,13 @@
+server:
+   port: 8080
+
+spring:
+   application:
+     name: fitmate-user
+
+auth0:
+  domain: dev-2a5e2ri5604hh3p0.us.auth0.com
+  clientId: cYguywOWKcpAKb5uZ0E5t2A4EcXE5yB6
+  clientSecret: aFJmsDDDHrVbKP5CXd_nxgzVbj7xrqUDJDR32m4Twi7c9skzX2g0oZYdLwexKv-e
+  audience: https://dev-2a5e2ri5604hh3p0.us.auth0.com/api/v2/
+  roles-claims: roles

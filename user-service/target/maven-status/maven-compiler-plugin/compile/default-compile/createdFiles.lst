@@ -1,0 +1,14 @@
+com\fitmate\user\model\WeeklyPlan.class
+com\fitmate\user\controller\UserServiceController.class
+com\fitmate\user\model\ResponseEntity.class
+com\fitmate\user\service\rest\Auth0RestService.class
+com\fitmate\user\service\UserService.class
+com\fitmate\user\constants\Auth0Constants.class
+com\fitmate\user\constants\RoleConstants.class
+com\fitmate\user\UserServiceApplication.class
+com\fitmate\user\controller\RoleController.class
+com\fitmate\user\config\SecurityConfig.class
+com\fitmate\user\filter\JwtFilter.class
+com\fitmate\user\model\UserProfile.class
+com\fitmate\user\config\Auth0Config.class
+com\fitmate\user\helper\ResponseHelper.class

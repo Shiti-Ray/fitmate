@@ -1,0 +1,14 @@
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\config\Auth0Config.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\config\SecurityConfig.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\constants\Auth0Constants.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\constants\RoleConstants.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\controller\RoleController.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\controller\UserServiceController.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\filter\JwtFilter.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\helper\ResponseHelper.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\model\ResponseEntity.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\model\UserProfile.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\model\WeeklyPlan.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\service\rest\Auth0RestService.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\service\UserService.java
+C:\Users\61076434\Desktop\Dissertation\Application\Backend\user-service\src\main\java\com\fitmate\user\UserServiceApplication.java
